@@ -1,5 +1,5 @@
 # 💫 About Me:
-🎓 Final-year BSc Computer Science student at City, University of London, passionate about building responsive, user-friendly web applications.<br>💻 Proficient in full-stack development with a focus on React, JavaScript, Python, and SQL.<br>🤖 Exploring Artificial Intelligence.<br>🌱 Keen on combining my interests in web development and AI to design impactful applications and solve challenging problems.
+🎓 Final-year BSc Computer Science student at City, University of London, passionate about building responsive, user-friendly web applications.<br>💻 Proficient in full-stack development with a focus on React, JavaScript, Python,SQL and MongoDB.<br>🤖 Exploring Artificial Intelligence.<br>🌱 Keen on combining my interests in web development and AI to design impactful applications and solve challenging problems.
 
 
 ## 🌐 Socials:
