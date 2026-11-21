@@ -3,7 +3,7 @@
 
 
 ## 🌐 Socials:
-[LinkedIn](https://www.linkedin.com/in/sbque05)(https://linkedin.com/in/https://www.linkedin.com/in/sbque05) 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sbque05/)
 [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:sakibimamul03@gmail.com) 
 
 # 💻 Tech Stack:
@@ -14,10 +14,3 @@
 ![](https://nirzak-streak-stats.vercel.app/?user=Sakib-05&theme=blueberry&hide_border=false)<br/>
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=Sakib-05&theme=blueberry&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-### 🔝 Top Contributed Repo
-
-![Top Contributed Repo](https://github-contributor-stats.vercel.app/api?username=Sakib-05&limit=5&theme=tokyonight&combine_all_yearly_contributions=true)
-
----
-
-![Visitor Count](https://visitcount.itsvg.in/api?id=Sakib-05&icon=2&color=2)
