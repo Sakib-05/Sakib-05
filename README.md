@@ -14,9 +14,9 @@
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=Sakib-05&theme=blueberry&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
 ### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Sakib-05&limit=5&theme=tokyonight&combine_all_yearly_contributions=true)
+
+![Top Contributed Repo](https://github-contributor-stats.vercel.app/api?username=Sakib-05&limit=5&theme=tokyonight&combine_all_yearly_contributions=true)
 
 ---
-[![](https://visitcount.itsvg.in/api?id=Sakib-05&icon=2&color=2)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+![Visitor Count](https://visitcount.itsvg.in/api?id=Sakib-05&icon=2&color=2)
